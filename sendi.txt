@@ -1,0 +1,6 @@
+/my-sendi-store
+├── index.html
+├── admin.html
+├── form.js
+├── admin.js
+├── style.css
