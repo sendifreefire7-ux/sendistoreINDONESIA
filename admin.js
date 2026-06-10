@@ -133,7 +133,7 @@ window.deleteUid = (i) => {
 
 document.getElementById("loginBtn").onclick = () => {
     let pass = document.getElementById("adminPass").value;
-    if(pass === "hamidah102030") {
+    if(pass === "SENDISTOREYT102030FFF") {
         document.getElementById("adminContent").style.display = "block";
         loadAdminData();
     } else alert("Password salah!");
